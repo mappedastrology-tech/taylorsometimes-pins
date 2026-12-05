@@ -1,0 +1,6 @@
+.pzart{width:1000px;height:1500px;transform-origin:0 0;position:relative;overflow:hidden}
+.pzart .ph{position:absolute;background-size:cover;background-position:center}
+.pzart .lb,.pzart .ft{position:absolute;left:60px;right:60px;display:flex;justify-content:space-between;font:700 22px "Inter Tight";letter-spacing:.22em;text-transform:uppercase}
+.pzart .lb{top:44px}
+.pzart .ft{bottom:44px}
+.pzart .blur{position:absolute;left:0;right:0;top:0;height:720px;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);-webkit-mask:linear-gradient(180deg,#000 70%,transparent);mask:linear-gradient(180deg,#000 70%,transparent);background:rgba(20,14,12,.25)}
