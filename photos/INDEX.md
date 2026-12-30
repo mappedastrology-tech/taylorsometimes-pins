@@ -2,7 +2,7 @@
 
 Use as `photoId` (path under photos/ without .jpg). `full/` and the rest are Taylor's own photos.
 
-**Batch 1 crops:** analog-cart-top (wicker analog cart), nails-maximalist-mixed, big-bend-road, hair-back-bronde-waves, boots-red-fringe-thrift, living-room-plank-ceiling
+**Batch 1 crops:** analog-cart-top (wicker analog cart), nails-maximalist-mixed, big-bend-road, hair-back-bronde-waves, boots-red-fringe-thrift, living-room-plank-ceiling, analog-cart-labeled (top basket with white labels), pine-ceiling-chandelier
 
 **Nails (full/):** 21C42821-full green, orange and chrome mix on a steering wheel; 600B05FA-full abstract mix with rings; 301E6275-full and 70BFB24B-full white and gray plaid; 3CA6D705-full and 741EE0AE-full burgundy and plaid with a black bag; 478DA6F8-full and F8D84E76-full checkerboard and gold, horizontal; 4D6CD01E-full and D79B6809-full burgundy, plaid and cream; B808AEBE-full nude almond with neutral plaid
 **Hair (full/):** hair-routine-back-view* back view waves; hair-routine-layered* front selfie; hair-routine-profile* side profile; hair-routine-blonde* blowout selfie; 6670EA78-full golden hour selfie
