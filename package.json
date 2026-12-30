@@ -1,1 +1,1 @@
-{"name":"taylorsometimes-pins","private":true,"dependencies":{"playwright":"^1.49.0"}}
+{"name":"taylorsometimes-pins","private":true,"dependencies":{"@sparticuz/chromium":"^158.0.1","playwright":"^1.49.0","playwright-core":"^1.66.1"}}
